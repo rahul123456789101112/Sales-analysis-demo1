@@ -80,3 +80,5 @@ git pull
 | List files | `ls` | `dir` |
 | Go into a folder | `cd folder-name` | `cd folder-name` |
 | Go up one folder | `cd ..` | `cd ..` |
+
+#Rahul Jat
